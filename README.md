@@ -21,3 +21,9 @@ Set the API key as a server-side secret.
 
 ## Production gate
 This is not ready for real student data. Replace synthetic information with verified policies. Add a managed database, consent records, privacy notice, staff authentication, rate limits, durable checkpointer, monitoring, and backups. Only then configure internships.certisured.com. No automated offer-letter issuance.
+
+## Demo
+- Staging URL: https://certisured-internship-agent-z82e.onrender.com
+- Recorded demo: [demo.mp4](./demo.mp4) (shows verified answers, fallback for unconfirmed details, and consent-based inquiry submission with synthetic data and no API keys exposed)
+- Tests: `python -m pytest -q` (`4 passed`)
+
